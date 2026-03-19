@@ -1,0 +1,14 @@
+C:\Users\Lale\source\repos\task 2\bin\Debug\net10.0\task 2.exe
+C:\Users\Lale\source\repos\task 2\bin\Debug\net10.0\task 2.deps.json
+C:\Users\Lale\source\repos\task 2\bin\Debug\net10.0\task 2.runtimeconfig.json
+C:\Users\Lale\source\repos\task 2\bin\Debug\net10.0\task 2.dll
+C:\Users\Lale\source\repos\task 2\bin\Debug\net10.0\task 2.pdb
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.AssemblyInfoInputs.cache
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.AssemblyInfo.cs
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.csproj.CoreCompileInputs.cache
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.dll
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\refint\task 2.dll
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.pdb
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\task 2.genruntimeconfig.cache
+C:\Users\Lale\source\repos\task 2\obj\Debug\net10.0\ref\task 2.dll
